@@ -163,6 +163,38 @@
     "#срочно",
     "#Греция"
    ]
+  },
+  {
+   "day": "2026-11-29",
+   "at": "2026-11-29T07:51:02.934199+00:00",
+   "message_id": 50,
+   "url_n": "https://ertnews.gr/eidiseis/kakokairia-argos-sfodres-vroxoptoseis-stin-attiki-diekopi-prosorina-i-kykloforia-sti-leoforo-karamanli-sti-voula-logo-syssoreysis-ydaton",
+   "link": "https://www.ertnews.gr/eidiseis/kakokairia-argos-sfodres-vroxoptoseis-stin-attiki-diekopi-prosorina-i-kykloforia-sti-leoforo-karamanli-sti-voula-logo-syssoreysis-ydaton/",
+   "title_ru": "Непогода «Аргос»: Сильные дожди в Аттике — Движение по проспекту Караманли в Вуле временно приостановлено из-за скопления воды",
+   "tok": [
+    "аргос",
+    "аттик",
+    "воды",
+    "време",
+    "вуле",
+    "движе",
+    "дожди",
+    "карам",
+    "непог",
+    "приос",
+    "просп",
+    "сильн",
+    "скопл"
+   ],
+   "nums": [],
+   "source": "ERT News",
+   "tags": [
+    "#налоги",
+    "#срочно",
+    "#Греция",
+    "#Афины",
+    "#юг_Афин"
+   ]
   }
  ]
 }
