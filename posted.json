@@ -195,6 +195,34 @@
     "#Афины",
     "#юг_Афин"
    ]
+  },
+  {
+   "day": "2026-11-30",
+   "at": "2026-11-30T07:51:00.349801+00:00",
+   "message_id": 51,
+   "url_n": "https://ertnews.gr/eidiseis/oikonomia/kaysima-ptosi-8-lepton-to-litro-se-venzini-kai-petrelaio-en-anamoni-ton-apofaseon-gia-tis-epidotiseis",
+   "link": "https://www.ertnews.gr/eidiseis/oikonomia/kaysima-ptosi-8-lepton-to-litro-se-venzini-kai-petrelaio-en-anamoni-ton-apofaseon-gia-tis-epidotiseis/",
+   "title_ru": "Топливо: Снижение цен на бензин и дизельное топливо на 8 лептов за литр — в ожидании решений по субсидиям",
+   "tok": [
+    "бензи",
+    "дизел",
+    "лепто",
+    "литр",
+    "ожида",
+    "решен",
+    "сниже",
+    "субси",
+    "топли",
+    "цен"
+   ],
+   "nums": [
+    "8"
+   ],
+   "source": "ERT News",
+   "tags": [
+    "#цены",
+    "#Греция"
+   ]
   }
  ]
 }
