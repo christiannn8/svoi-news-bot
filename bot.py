@@ -23,7 +23,7 @@ TOPICS = {
  "#транспорт": r"metro|\bbus\b|ferry|ferries|train|transport|airport|tram|taxi|μετρό|λεωφορ|συγκοινων|πλοί|τρένο|αεροδρόμ|οασα|στάση εργασίας",
  "#быт": r"electricity|water supply|utilit|school|hospital|health|garbage|ρεύμα|νερό|δήμο|σχολ|νοσοκομ|καθαριότητα|δεη",
  "#цены": r"\bprice|inflation|cost of living|wage|salary|τιμές|ακρίβεια|πληθωρισμ|μισθ",
- "#срочно": r"breaking|urgent|warning|red alert|civil protection|strike|storm|κακοκαιρία|πολιτική προστασία|απεργ|112",
+ "#срочно": r"breaking|urgent|warning|red alert|civil protection|strike|πολιτική προστασία|απεργ|112",
 }
 GREECE = r"greece|greek|athens|attica|ελλάδ|ελλην|αθήν|αττικ"
 ATHENS = r"athens|attica|αθήν|αττικ"
@@ -49,6 +49,9 @@ def plain(s):
     return "".join(ch for ch in s if unicodedata.category(ch) != "Mn").lower()
 
 JUNK = re.compile(r"σχετικο αρχειο|πραξη βεβαιωσης|προκηρυξη διαγωνισμ|διακηρυξη|συνεντευξ|interview|βιντεο|video:|live blog|podcast|ομιλια|speech|δηλωσ", re.I)
+# Погоду не публикуем (решение Артёма 30.11.2026): прогнозы, непогода, ливни, снег, жара, ветер, наводнения
+WEATHER = re.compile(r"weather|meteo|\bforecast of|\bstorms?\b|thunderstorm|\brain(fall|s|y)?\b|downpour|\bsnow|heatwave|heat wave|\bhail|beaufort|\bfrost|cold snap|temperatures?\b|\bflood"
+                     r"|(?<!\w)καιρ(ος|ου|ο)(?!\w)|κακοκαιρ|μετεωρολογ|(?<!\w)εμυ(?!\w)|βροχ|χιον|καταιγιδ|καυσων|θερμοκρασ|μποφορ|παγετ|χαλαζ|πλημμυρ|ανεμ|θυελλ", re.I)
 QUOTE_TITLE = re.compile(r"^[^:«\"“]{3,70}:\s*[«\"“]")
 
 def sentences(text):
@@ -122,6 +125,7 @@ def candidates(feeds, now, max_age_h=72):
                 tags = tags or [h for h in f["hashtags"] if h in ALLOWED and h not in ("#Греция", "#Афины", "#юг_Афин")]
             if not tags: continue
             if f["tier"] == "B" and not re.search(GREECE, blob): continue
+            if WEATHER.search(plain(head)): continue  # погода
             if len(title) > 160 or JUNK.search(plain(blob)) or QUOTE_TITLE.search(title): continue  # интервью, речи, цитаты, документы
             sents = [x for x in trim(sentences(text)) if x.count("«") + x.count("“") + x.count('"') < 2]
             if sents and plain(sents[0])[:60] == plain(title)[:60]: sents = sents[1:]  # первое предложение = заголовок

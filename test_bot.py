@@ -48,3 +48,17 @@ def test_people_checks():
     assert people.check(p, {"posted": []}) == []
     assert any("уже публиковались" in e for e in people.check(p, {"posted": [{"ids": ["T1"]}]}))
     assert any("восклицательный" in e for e in people.check(dict(p, text=p["text"] + "!"), {"posted": []}))
+
+
+def test_weather_filtered():
+    from bot import WEATHER, plain
+    yes = ["Καιρός: Έρχονται χιόνια, καταιγίδες και θυελλώδεις άνεμοι 10 μποφόρ",
+           "Κακοκαιρία «Άργος»: Σφοδρές βροχοπτώσεις στην Αττική",
+           "Storms batter Thesprotia prompting 150 emergency calls for flooding",
+           "Heatwave: temperatures to reach 42C in Athens"]
+    no = ["Strike today by public sector: how transport, ferries and schools are affected",
+          "Fuel prices drop 8 cents per litre", "New train line to Piraeus opens",
+          "Ukraine refugees: residence permits extended", "Ευκαιρία για ενοικιαστές: νέο επίδομα",
+          "Επίκαιρο ζήτημα: φόρος ακινήτων", "Οι πολίτες ενημερώθηκαν έγκαιρα για την απεργία"]
+    for t in yes: assert WEATHER.search(plain(t)), t
+    for t in no: assert not WEATHER.search(plain(t)), t
