@@ -223,6 +223,38 @@
     "#цены",
     "#Греция"
    ]
+  },
+  {
+   "day": "2026-12-01",
+   "at": "2026-12-01T07:50:48.974153+00:00",
+   "message_id": 54,
+   "url_n": "https://en.protothema.gr/2026/12/01/natural-gas-bills-rise-83-as-government-weighs-winter-subsidies-for-households-and-businesses",
+   "link": "https://en.protothema.gr/2026/12/01/natural-gas-bills-rise-83-as-government-weighs-winter-subsidies-for-households-and-businesses/",
+   "title_ru": "Счета за природный газ выросли на 83%, в то время как правительство рассматривает вопрос о предоставлении зимних субсидий домохозяйствам и предприятиям",
+   "tok": [
+    "вопро",
+    "время",
+    "вырос",
+    "газ",
+    "домох",
+    "зимни",
+    "прави",
+    "предо",
+    "предп",
+    "приро",
+    "рассм",
+    "субси",
+    "счета"
+   ],
+   "nums": [
+    "83"
+   ],
+   "source": "ProtoThema English",
+   "tags": [
+    "#транспорт",
+    "#цены",
+    "#Греция"
+   ]
   }
  ]
 }
