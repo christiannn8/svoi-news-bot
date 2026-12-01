@@ -4,7 +4,7 @@
 Запуск: ACTIONS_FILE=admin/x.json [DRY_RUN=1] python admin.py"""
 import json, os, sys, pathlib
 from bot import tg, log, CHAT_ID
-ALLOWED = {"createForumTopic", "sendMessage", "pinChatMessage", "unpinChatMessage", "deleteMessage", "sendPhoto", "editForumTopic", "editMessageText", "setChatDescription"}
+ALLOWED = {"createForumTopic", "sendMessage", "pinChatMessage", "unpinChatMessage", "deleteMessage", "sendPhoto", "editForumTopic", "editMessageText", "setChatDescription", "sendMediaGroup"}
 HERE = pathlib.Path(__file__).parent
 
 def subst(v, ctx):
@@ -21,6 +21,13 @@ def main():
     ctx = {}
     for i, s in enumerate(steps):
         p = dict(subst(s.get("params", {}), ctx), chat_id=CHAT_ID)
+        if s["method"] == "sendMediaGroup":  # альбом: photos = пути к файлам в репозитории, подпись на первом фото
+            media, files = [], {}
+            for k, f in enumerate(p.pop("photos")):
+                m = {"type": "photo", "media": f"attach://p{k}"}
+                if k == 0 and p.get("caption"): m.update(caption=p.pop("caption"), parse_mode=p.pop("parse_mode", "HTML"))
+                media.append(m); files[f"p{k}"] = (pathlib.Path(f).name, (HERE / f).read_bytes(), "image/jpeg")
+            p = dict(data=dict(p, media=json.dumps(media, ensure_ascii=False)), files=files)
         r = tg(s["method"], p); res = r.json(); log(f"шаг {i} {s['method']}: {r.text[:300]}")
         if not res.get("ok"):
             if s.get("optional"): continue
