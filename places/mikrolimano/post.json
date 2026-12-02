@@ -1,0 +1,17 @@
+{
+  "slug": "mikrolimano",
+  "name": "Микролимано",
+  "category": "ресторан",
+  "area": "Пирей",
+  "south": true,
+  "photos": ["1.jpg", "2.jpg", "3.jpg"],
+  "photo_sources": [
+    "https://commons.wikimedia.org/wiki/File:IMG_Mikrolimano_2022.jpg (CC BY-SA 4.0, Pavlos1988)",
+    "https://commons.wikimedia.org/wiki/File:Mikrolimano_(3792336834).jpg (CC BY 2.0, Francisco Restivo)",
+    "https://commons.wikimedia.org/wiki/File:Mikrolimano,_Attica,_Hellas.jpg (CC BY-SA 4.0, Thomas1779)"
+  ],
+  "fact_sources": [
+    "https://destinationpiraeus.com/en/prdct/food-mikrolimano (официальный туристический сайт Пирея: рестораны, история, названия)"
+  ],
+  "caption": "🐟 <b>Микролимано</b>\n\nМаленькая круглая гавань в Пирее под холмом Кастелла. Вдоль набережной тянется ряд рыбных таверн, ресторанов и кафе: свежая рыба, морепродукты, мезедес, есть и рестораны со звёздами Мишлен. В древности здесь была военная гавань Мунихия, потом место звали Турколимано, а у причалов до сих пор стоят рыбацкие лодки и парусники.\n\n<b>Совет от своих:</b> приходите к закату и выбирайте столик у самой воды. После ужина можно подняться на Кастеллу - оттуда вся гавань как на ладони.\n\n<b>Цены:</b> у каждого заведения свои, меню и описание набережной на destinationpiraeus.com\n\n📍 <a href=\"https://www.google.com/maps/search/?api=1&query=Mikrolimano+Piraeus\">Открыть в Google Maps</a>\n\nФото: Wikimedia Commons (CC BY-SA 4.0 Pavlos1988, CC BY 2.0 Francisco Restivo, CC BY-SA 4.0 Thomas1779)\n\n#где_поесть #Пирей"
+}
