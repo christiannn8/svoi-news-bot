@@ -314,6 +314,35 @@
     "#быт",
     "#Греция"
    ]
+  },
+  {
+   "day": "2026-12-07",
+   "at": "2026-12-07T07:52:19.770506+00:00",
+   "message_id": 69,
+   "url_n": "https://en.protothema.gr/2026/12/06/cyberattack-on-greek-government-systems-ongoing-as-official-urges-users-to-change-taxisnet-passwords",
+   "link": "https://en.protothema.gr/2026/12/06/cyberattack-on-greek-government-systems-ongoing-as-official-urges-users-to-change-taxisnet-passwords/",
+   "title_ru": "Кибератака на системы греческого правительства продолжается, а официальный представитель призывает пользователей сменить пароли в системе Taxisnet",
+   "tok": [
+    "taxis",
+    "грече",
+    "кибер",
+    "офици",
+    "парол",
+    "польз",
+    "прави",
+    "предс",
+    "призы",
+    "продо",
+    "систе",
+    "смени"
+   ],
+   "nums": [],
+   "source": "ProtoThema English",
+   "tags": [
+    "#налоги",
+    "#транспорт",
+    "#Греция"
+   ]
   }
  ]
 }
