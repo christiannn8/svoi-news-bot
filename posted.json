@@ -343,6 +343,28 @@
     "#транспорт",
     "#Греция"
    ]
+  },
+  {
+   "day": "2026-12-08",
+   "at": "2026-12-08T07:51:27.271479+00:00",
+   "message_id": 72,
+   "url_n": "https://keeptalkinggreece.com/2026/12/07/cyberattacks-greece-tax-system-still-ongoing-dec-7",
+   "link": "https://www.keeptalkinggreece.com/2026/12/07/cyberattacks-greece-tax-system-still-ongoing-dec-7/",
+   "title_ru": "Кибератаки на налоговую систему Греции продолжаются",
+   "tok": [
+    "греци",
+    "кибер",
+    "налог",
+    "продо",
+    "систе"
+   ],
+   "nums": [],
+   "source": "Keep Talking Greece",
+   "tags": [
+    "#налоги",
+    "#транспорт",
+    "#Греция"
+   ]
   }
  ]
 }
