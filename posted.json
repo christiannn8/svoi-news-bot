@@ -365,6 +365,39 @@
     "#транспорт",
     "#Греция"
    ]
+  },
+  {
+   "day": "2026-12-09",
+   "at": "2026-12-09T07:51:04.466391+00:00",
+   "message_id": 73,
+   "url_n": "https://minfin.gov.gr/nikos-papathanasis-20-ekat-evro-gia-tin-endoepicheirisiaki-katartisi-ergazomenon-se-stratigikes-technologies-gia-tin-evropi-kai-tomeis-amynas-kai-asfaleias",
+   "link": "https://minfin.gov.gr/nikos-papathanasis-20-ekat-evro-gia-tin-endoepicheirisiaki-katartisi-ergazomenon-se-stratigikes-technologies-gia-tin-evropi-kai-tomeis-amynas-kai-asfaleias/",
+   "title_ru": "Никос Папафанасис: 20 млн евро на внутрипредприятийное обучение работников в области стратегических технологий для Европы, а также в секторах обороны и безопасности",
+   "tok": [
+    "безоп",
+    "внутр",
+    "евро",
+    "европ",
+    "млн",
+    "никос",
+    "облас",
+    "оборо",
+    "обуче",
+    "папаф",
+    "работ",
+    "секто",
+    "страт",
+    "также",
+    "техно"
+   ],
+   "nums": [
+    "20"
+   ],
+   "source": "Минфин Греции",
+   "tags": [
+    "#быт",
+    "#Греция"
+   ]
   }
  ]
 }
