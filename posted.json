@@ -398,6 +398,40 @@
     "#быт",
     "#Греция"
    ]
+  },
+  {
+   "day": "2026-12-10",
+   "at": "2026-12-10T07:50:29.256062+00:00",
+   "message_id": 77,
+   "url_n": "https://ertnews.gr/eidiseis/ellada/xoris-taksi-i-attiki-tin-triti-15-dekemvriou-24ori-apergia-apo-ton-sata-i-anoxi-tou-kladou-teleiose",
+   "link": "https://www.ertnews.gr/eidiseis/ellada/xoris-taksi-i-attiki-tin-triti-15-dekemvriou-24ori-apergia-apo-ton-sata-i-anoxi-tou-kladou-teleiose/",
+   "title_ru": "В Аттике во вторник, 15 декабря, не будет такси: 24-часовая забастовка, объявленная профсоюзом SATA – «Терпение отрасли иссякло»",
+   "tok": [
+    "sata",
+    "аттик",
+    "будет",
+    "вторн",
+    "декаб",
+    "забас",
+    "иссяк",
+    "объяв",
+    "отрас",
+    "профс",
+    "такси",
+    "терпе",
+    "часов"
+   ],
+   "nums": [
+    "15",
+    "24"
+   ],
+   "source": "ERT News",
+   "tags": [
+    "#налоги",
+    "#срочно",
+    "#Греция",
+    "#Афины"
+   ]
   }
  ]
 }
