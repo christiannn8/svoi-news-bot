@@ -1,0 +1,44 @@
+{
+ "dates": "11-13 декабря",
+ "bg_position": "center 45%",
+ "overlay": "linear-gradient(180deg,rgba(5,10,30,.72),rgba(5,10,30,.5) 35%,rgba(5,10,30,.72))",
+ "bg_source": "https://commons.wikimedia.org/wiki/File:Red_and_gold_Christmas_baubles_at_Syntagma_Square_on_December_13,_2022.jpg",
+ "events": [
+  {
+   "day": "сб-вс",
+   "time": "сб с 14:00",
+   "name": "PLAYMOBIL Christmas Odyssey",
+   "place": "Марина Флисвос, Палео Фалиро",
+   "tags": "бесплатно · детям"
+  },
+  {
+   "day": "пт 11",
+   "time": "19:00",
+   "name": "Ёлка и Bronza Banda в Вуле",
+   "place": "Площадь Имион, Вула",
+   "tags": ""
+  },
+  {
+   "day": "пт-вс",
+   "time": "до 22:00",
+   "name": "Рождественская деревня",
+   "place": "Площадь Кораи, Пирей",
+   "tags": "детям"
+  },
+  {
+   "day": "пт 11",
+   "time": "20:00",
+   "name": "Оперетта Бернстайна Candide",
+   "place": "Мегарон, центр Афин",
+   "tags": ""
+  },
+  {
+   "day": "пт-вс",
+   "time": "до 20.12",
+   "name": "The Meet Market Christmas",
+   "place": "Старое депо OSY, Гази",
+   "tags": "бесплатно"
+  }
+ ],
+ "caption": "🎭 <b>Куда пойти на выходных · 11-13 декабря</b>\n\n⛵ <b>PLAYMOBIL Christmas Odyssey</b> · сб 14:00-18:00, вс 10:00-17:00\nМарина Флисвос. Игровая площадка у корабля Одиссея, вход свободный. Концерт APON отменён.\n<a href=\"https://www.google.com/maps/search/?api=1&query=Flisvos+Marina+Palaio+Faliro\">Карта</a> · <a href=\"https://www.vimaonline.gr/palaio-faliro/marina-floisvou-akyrosi-apon/\">Источник</a>\n\n🎄 <b>Зажжение ёлки в Вуле</b> · пт 11.12, 19:00\nПлощадь Имион. Живая музыка: колядки и балканские ритмы от Bronza Banda.\n<a href=\"https://www.google.com/maps/search/?api=1&query=Plateia+Imion+Voula\">Карта</a> · <a href=\"https://efhmeris.gr/christoygenna-2026-sti-vari-voyla-voyliag/\">Источник</a>\n\n🎠 <b>Рождественская деревня в Пирее</b> · пт 16:00-22:00, сб-вс 10:00-22:00\nПлощадь Кораи. Карусель, паровозик, в выходные мастерская эльфов для детей.\n<a href=\"https://www.google.com/maps/search/?api=1&query=Plateia+Korai+Piraeus\">Карта</a> · <a href=\"https://www.noupou.gr/culture/xristougenna-ston-peiraia-2026-to-xristougenniatiko-xorio-oi-sinavlies-i-kokkini-nixta-kai-olo-to-programma-ton-ekdiloseon/\">Источник</a>\n\n🎼 <b>Candide Бернстайна</b> · пт 11.12, 20:00\nМегарон, зал Трианти. На греческом, титры и на английском. Билеты 10-55 €.\n<a href=\"https://www.google.com/maps/search/?api=1&query=Megaron+Athens+Concert+Hall\">Карта</a> · <a href=\"https://www.culturenow.gr/leonard-bernstein-candide-me-tin-kamerata-xana-sto-megaro-moysikis-athinon/\">Источник</a>\n\n🎁 <b>The Meet Market</b> · пт 17:00-22:00, сб-вс 12:00-22:00\nСтарое депо OSY, Гази. Ярмарка 200+ греческих марок, вход свободный.\n<a href=\"https://www.google.com/maps/search/?api=1&query=Ermou+154+Athens\">Карта</a> · <a href=\"https://www.lifo.gr/guide/nightlife/news/meet-market-christmas-edition-2026-10-imeres-gemates-shopping-moysiki-geyseis\">Источник</a>\n\n💬 Знаете хорошее событие? Напишите в «Вопросы и помощь».\nФон: George E. Koronaios, Wikimedia Commons, CC BY-SA 4.0"
+}
