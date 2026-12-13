@@ -432,6 +432,36 @@
     "#Греция",
     "#Афины"
    ]
+  },
+  {
+   "day": "2026-12-13",
+   "at": "2026-12-13T07:53:14.194599+00:00",
+   "message_id": 80,
+   "url_n": "https://ertnews.gr/eidiseis/xoris-taksi-i-attiki-tin-triti-15-dekemvriou-sto-epikentro-i-ypoxreotiki-ilektrokinisi",
+   "link": "https://www.ertnews.gr/eidiseis/xoris-taksi-i-attiki-tin-triti-15-dekemvriou-sto-epikentro-i-ypoxreotiki-ilektrokinisi/",
+   "title_ru": "Во вторник, 15 декабря, в Аттике не будет такси — в центре внимания — обязательный переход на электромобили",
+   "tok": [
+    "аттик",
+    "будет",
+    "внима",
+    "вторн",
+    "декаб",
+    "обяза",
+    "перех",
+    "такси",
+    "центр",
+    "элект"
+   ],
+   "nums": [
+    "15"
+   ],
+   "source": "ERT News",
+   "tags": [
+    "#налоги",
+    "#срочно",
+    "#Греция",
+    "#Афины"
+   ]
   }
  ]
 }
