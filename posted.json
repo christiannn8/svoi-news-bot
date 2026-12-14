@@ -462,6 +462,33 @@
     "#Греция",
     "#Афины"
    ]
+  },
+  {
+   "day": "2026-12-14",
+   "at": "2026-12-14T07:53:32.994878+00:00",
+   "message_id": 81,
+   "url_n": "https://ertnews.gr/eidiseis/ptosi-stis-times-petrelaiou-kai-fysikou-aeriou-anisyxia-gia-tis-ayksiseis-sto-reyma",
+   "link": "https://www.ertnews.gr/eidiseis/ptosi-stis-times-petrelaiou-kai-fysikou-aeriou-anisyxia-gia-tis-ayksiseis-sto-reyma/",
+   "title_ru": "Падение цен на нефть и природный газ — опасения по поводу повышения тарифов на электроэнергию",
+   "tok": [
+    "газ",
+    "нефть",
+    "опасе",
+    "паден",
+    "повод",
+    "повыш",
+    "приро",
+    "тариф",
+    "цен",
+    "элект"
+   ],
+   "nums": [],
+   "source": "ERT News",
+   "tags": [
+    "#быт",
+    "#цены",
+    "#Греция"
+   ]
   }
  ]
 }
