@@ -489,6 +489,39 @@
     "#цены",
     "#Греция"
    ]
+  },
+  {
+   "day": "2026-12-15",
+   "at": "2026-12-15T07:53:27.413569+00:00",
+   "message_id": 82,
+   "url_n": "https://minfin.gov.gr/epekteinetai-i-epidotisi-kafsimon-gia-tin-periodo-16-dekemvriou-2026-eos-tis-7-ianouariou-2027",
+   "link": "https://minfin.gov.gr/epekteinetai-i-epidotisi-kafsimon-gia-tin-periodo-16-dekemvriou-2026-eos-tis-7-ianouariou-2027/",
+   "title_ru": "Срок действия субсидии на топливо продлевается на период с 16 декабря 2026 года по 7 января 2027 года",
+   "tok": [
+    "2026",
+    "2027",
+    "года",
+    "дейст",
+    "декаб",
+    "перио",
+    "продл",
+    "срок",
+    "субси",
+    "топли",
+    "январ"
+   ],
+   "nums": [
+    "16",
+    "2026",
+    "2027",
+    "7"
+   ],
+   "source": "Минфин Греции",
+   "tags": [
+    "#налоги",
+    "#закон",
+    "#Греция"
+   ]
   }
  ]
 }
