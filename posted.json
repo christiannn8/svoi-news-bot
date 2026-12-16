@@ -522,6 +522,44 @@
     "#закон",
     "#Греция"
    ]
+  },
+  {
+   "day": "2026-12-16",
+   "at": "2026-12-16T07:53:34.010107+00:00",
+   "message_id": 83,
+   "url_n": "https://en.protothema.gr/2026/12/16/end-of-the-road-for-advance-tax-payments-after-70-years-relief-of-up-to-e1-1-billion-a-year-until-2034-for-1-2-million-professionals-and-businesses",
+   "link": "https://en.protothema.gr/2026/12/16/end-of-the-road-for-advance-tax-payments-after-70-years-relief-of-up-to-e1-1-billion-a-year-until-2034-for-1-2-million-professionals-and-businesses/",
+   "title_ru": "После 70 лет — конец авансовым налоговым платежам: до 2034 года 1,2 млн специалистов и предприятий получат льготы на сумму до 1,1 млрд евро в год",
+   "tok": [
+    "2034",
+    "аванс",
+    "год",
+    "года",
+    "евро",
+    "конец",
+    "лет",
+    "льгот",
+    "млн",
+    "млрд",
+    "налог",
+    "плате",
+    "получ",
+    "после",
+    "предп",
+    "специ",
+    "сумму"
+   ],
+   "nums": [
+    "1.1",
+    "1.2",
+    "2034",
+    "70"
+   ],
+   "source": "ProtoThema English",
+   "tags": [
+    "#налоги",
+    "#Греция"
+   ]
   }
  ]
 }
