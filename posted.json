@@ -591,6 +591,40 @@
     "#Греция",
     "#Афины"
    ]
+  },
+  {
+   "day": "2026-12-22",
+   "at": "2026-12-22T07:53:59.847439+00:00",
+   "message_id": 89,
+   "url_n": "https://en.protothema.gr/2026/12/22/greeces-tax-services-face-10-days-of-disruption-from-new-years-day-what-changes-for-payments-and-instalments",
+   "link": "https://en.protothema.gr/2026/12/22/greeces-tax-services-face-10-days-of-disruption-from-new-years-day-what-changes-for-payments-and-instalments/",
+   "title_ru": "Налоговые органы Греции столкнутся с 10-дневным перерывом в работе, начиная с Нового года — что изменится в порядке осуществления платежей и внесения взносов",
+   "tok": [
+    "взнос",
+    "внесе",
+    "года",
+    "греци",
+    "дневн",
+    "измен",
+    "налог",
+    "начин",
+    "новог",
+    "орган",
+    "осуще",
+    "перер",
+    "плате",
+    "поряд",
+    "работ",
+    "столк"
+   ],
+   "nums": [
+    "10"
+   ],
+   "source": "ProtoThema English",
+   "tags": [
+    "#налоги",
+    "#Греция"
+   ]
   }
  ]
 }
