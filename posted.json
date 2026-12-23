@@ -625,6 +625,42 @@
     "#налоги",
     "#Греция"
    ]
+  },
+  {
+   "day": "2026-12-23",
+   "at": "2026-12-23T07:54:53.507715+00:00",
+   "message_id": 90,
+   "url_n": "https://en.protothema.gr/2026/12/22/twin-epidemic-over-the-festive-season-biggest-flu-wave-in-eight-years-surges-alongside-covid-19-cases",
+   "link": "https://en.protothema.gr/2026/12/22/twin-epidemic-over-the-festive-season-biggest-flu-wave-in-eight-years-surges-alongside-covid-19-cases/",
+   "title_ru": "Двойная эпидемия в праздничный сезон: самая масштабная за последние восемь лет волна гриппа набирает обороты на фоне роста числа случаев COVID-19",
+   "tok": [
+    "covid",
+    "волна",
+    "восем",
+    "грипп",
+    "двойн",
+    "лет",
+    "масшт",
+    "набир",
+    "оборо",
+    "после",
+    "празд",
+    "роста",
+    "самая",
+    "сезон",
+    "случа",
+    "фоне",
+    "числа",
+    "эпиде"
+   ],
+   "nums": [
+    "19"
+   ],
+   "source": "ProtoThema English",
+   "tags": [
+    "#быт",
+    "#Греция"
+   ]
   }
  ]
 }
