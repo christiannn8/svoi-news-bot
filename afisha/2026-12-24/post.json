@@ -1,0 +1,14 @@
+{
+ "dates": "25-27 декабря",
+ "bg_position": "center 40%",
+ "overlay": "linear-gradient(180deg,rgba(5,10,30,.78),rgba(5,10,30,.6) 35%,rgba(5,10,30,.78))",
+ "bg_source": "https://commons.wikimedia.org/wiki/File:Christmas_tree_and_presents_outside_Astir_Beach,_Vouliagmeni,_Athens,_Greece,_Christmas_2009.jpg",
+ "events": [
+  {"day": "пт-вс", "time": "10:00-22:00", "name": "Каток у Канала и живое пианино", "place": "SNFCC, Палео Фалиро", "tags": "бесплатно"},
+  {"day": "пт-вс", "time": "с 17:00", "name": "Световой фестиваль Dreamscape", "place": "Парк SNFCC, Палео Фалиро", "tags": ""},
+  {"day": "сб 26", "time": "12:00", "name": "Kids Radio Banda", "place": "Площадь Синтагма", "tags": "детям"},
+  {"day": "сб 26", "time": "18:30", "name": "Papazó на Синтагме", "place": "Площадь Синтагма", "tags": "бесплатно"},
+  {"day": "вс 27", "time": "20:30", "name": "Рождество с Моцартом", "place": "Мегарон, центр Афин", "tags": ""}
+ ],
+ "caption": "🎭 <b>Куда пойти на выходных · 25-27 декабря</b>\n\n⛸ <b>Каток у Канала</b> · пт-вс 10:00-22:00\nSNFCC, вход свободный, с 5 лет. В сб и вс с 17:00 до 19:00 играет живое пианино. Работает, если позволяет погода.\n<a href=\"https://www.google.com/maps/search/?api=1&query=Stavros+Niarchos+Foundation+Cultural+Center\">Карта</a> · <a href=\"https://www.snfcc.org/en/event/ice-rink-by-the-canal/\">Источник</a>\n\n✨ <b>Световой фестиваль Dreamscape</b> · пт-вс с 17:00\nПарк SNFCC. Светящиеся фигуры, птицы и рыбы Седрика Ле Борня среди деревьев, до 7 января.\n<a href=\"https://www.google.com/maps/search/?api=1&query=Stavros+Niarchos+Park\">Карта</a> · <a href=\"https://www.snfcc.org/en/event/light-installations-festival-dreamscape/\">Источник</a>\n\n🎈 <b>Kids Radio Banda</b> · сб 26.12, 12:00\nСинтагма. Дневной семейный концерт с рождественскими песнями.\n<a href=\"https://www.google.com/maps/search/?api=1&query=Syntagma+Square+Athens\">Карта</a> · <a href=\"https://www.thisisathens.org/events/christmas-in-athens-for-kids-2026\">Источник</a>\n\n🎶 <b>Papazó на Синтагме</b> · сб 26.12, 18:30\nВечерний концерт под праздничными огнями, вход свободный.\n<a href=\"https://www.google.com/maps/search/?api=1&query=Syntagma+Square+Athens\">Карта</a> · <a href=\"https://www.thisisathens.org/events/christmas-in-athens-live-concerts-across-the-city-2026\">Источник</a>\n\n🎻 <b>Рождество с Моцартом</b> · вс 27.12, 20:30\nМегарон. Камерата на старинных инструментах, сопрано Юлия Лежнева. Билеты 15-55 €.\n<a href=\"https://www.google.com/maps/search/?api=1&query=Megaron+Athens+Concert+Hall\">Карта</a> · <a href=\"https://www.thisisathens.org/events/christmas-with-mozart-on-period-instruments\">Источник</a>\n\n💬 Знаете хорошее событие? Напишите в «Вопросы и помощь».\nФон: Vouliagmeni, Wikimedia Commons, общественное достояние"
+}
