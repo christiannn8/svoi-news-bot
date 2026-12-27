@@ -755,6 +755,37 @@
     "#быт",
     "#Греция"
    ]
+  },
+  {
+   "day": "2026-12-27",
+   "at": "2026-12-27T07:53:42.344869+00:00",
+   "message_id": 101,
+   "url_n": "https://en.protothema.gr/2026/12/26/hackers-access-customer-data-in-second-cyberattack-on-greek-supermarket-chain-sklavenitis-in-days",
+   "link": "https://en.protothema.gr/2026/12/26/hackers-access-customer-data-in-second-cyberattack-on-greek-supermarket-chain-sklavenitis-in-days/",
+   "title_ru": "Хакеры получили доступ к данным клиентов в ходе второй за последние несколько дней кибератаки на греческую сеть супермаркетов «Склавенитис»",
+   "tok": [
+    "второ",
+    "грече",
+    "данны",
+    "дней",
+    "досту",
+    "кибер",
+    "клиен",
+    "неско",
+    "получ",
+    "после",
+    "сеть",
+    "склав",
+    "супер",
+    "хакер",
+    "ходе"
+   ],
+   "nums": [],
+   "source": "ProtoThema English",
+   "tags": [
+    "#налоги",
+    "#Греция"
+   ]
   }
  ]
 }
