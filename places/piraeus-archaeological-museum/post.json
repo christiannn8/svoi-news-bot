@@ -1,0 +1,19 @@
+{
+  "slug": "piraeus-archaeological-museum",
+  "name": "Археологический музей Пирея",
+  "category": "достопримечательность",
+  "area": "Пирей",
+  "south": true,
+  "photos": ["1.jpg", "2.jpg", "3.jpg"],
+  "photo_sources": [
+    "https://commons.wikimedia.org/wiki/File:Piraeus_Athena_(Archaeological_Museum_of_Piraeus,_2-12-2023).jpg (CC BY-SA 4.0, George E. Koronaios)",
+    "https://commons.wikimedia.org/wiki/File:Ancient_Greek_warship_ram_(Archaeological_museum_of_Piraeus,_2-12-2023).jpg (CC BY-SA 4.0, George E. Koronaios)",
+    "https://commons.wikimedia.org/wiki/File:Two_funerary_lions_(Archaeological_Museum_of_Piraeus,_2-12-2023).jpg (CC BY-SA 4.0, George E. Koronaios)"
+  ],
+  "fact_sources": [
+    "https://archaeologicalmuseums.culture.gov.gr/en/museum/5df34af3deca5e2d79e8c183/archaeological-museum-of-piraeus (часы, билет 10 €, вторник выходной, коллекция)",
+    "https://www.visitgreece.gr/en/experiences/culture/museums/archaeological-museum-of-piraeus-and-ancient-theatre-of-zea (бронзовые статуи 1959 года)",
+    "https://www.destinationpiraeus.com/en/prdct/visit-archaeological-museum (Аполлон, Артемиды, Афина, театр Зеа)"
+  ],
+  "caption": "🏛 <b>Археологический музей Пирея</b>\n\nНебольшой музей у марины Зеа с находками из Пирея и южного побережья Аттики, от микенской эпохи до римских времён. Главное здесь - бронзовые статуи Аполлона, Афины и двух Артемид IV века до н. э., найденные в Пирее в 1959 году. Во дворе музея раскопан эллинистический театр Зеа.\n\n<b>Совет от своих:</b> выходной у музея во вторник, а не в понедельник. Зимой он закрывается в 15:30, так что приезжайте с утра, а после прогуляйтесь вдоль марины.\n\n<b>Часы:</b> зимой (1.11-31.03) 08:30-15:30, летом (1.04-31.10) 09:00-17:00, вторник выходной.\n<b>Вход:</b> 10 €, билеты онлайн на tickets.hh.gr или в кассе.\n\n📍 <a href=\"https://www.google.com/maps/search/?api=1&query=Archaeological+Museum+of+Piraeus\">Открыть в Google Maps</a>\n\nФото: Wikimedia Commons (CC BY-SA 4.0 George E. Koronaios)\n\n#достопримечательности #Пирей"
+}
