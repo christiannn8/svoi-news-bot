@@ -786,6 +786,34 @@
     "#налоги",
     "#Греция"
    ]
+  },
+  {
+   "day": "2026-12-28",
+   "at": "2026-12-28T07:53:24.556084+00:00",
+   "message_id": 103,
+   "url_n": "https://ertnews.gr/eidiseis/eksarsi-gripis-kai-koronoiou-asfyktiki-piesi-sta-nosokomeia-elleipseis-se-farmaka-kai-test-prin-tin-koryfosi",
+   "link": "https://www.ertnews.gr/eidiseis/eksarsi-gripis-kai-koronoiou-asfyktiki-piesi-sta-nosokomeia-elleipseis-se-farmaka-kai-test-prin-tin-koryfosi/",
+   "title_ru": "Вспышка гриппа и коронавируса: огромная нагрузка на больницы — нехватка лекарств и тестов перед пиком эпидемии",
+   "tok": [
+    "больн",
+    "вспыш",
+    "грипп",
+    "корон",
+    "лекар",
+    "нагру",
+    "нехва",
+    "огром",
+    "перед",
+    "пиком",
+    "тесто",
+    "эпиде"
+   ],
+   "nums": [],
+   "source": "ERT News",
+   "tags": [
+    "#быт",
+    "#Греция"
+   ]
   }
  ]
 }
