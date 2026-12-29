@@ -814,6 +814,34 @@
     "#быт",
     "#Греция"
    ]
+  },
+  {
+   "day": "2026-12-29",
+   "at": "2026-12-29T07:53:41.351321+00:00",
+   "message_id": 107,
+   "url_n": "https://en.protothema.gr/2026/12/28/greece-makes-face-masks-compulsory-in-hospitals-amid-surge-in-covid-and-flu-cases",
+   "link": "https://en.protothema.gr/2026/12/28/greece-makes-face-masks-compulsory-in-hospitals-amid-surge-in-covid-and-flu-cases/",
+   "title_ru": "Греция вводит обязательное ношение масок в больницах на фоне роста числа случаев COVID-19 и гриппа",
+   "tok": [
+    "covid",
+    "больн",
+    "вводи",
+    "греци",
+    "грипп",
+    "масок",
+    "ношен",
+    "обяза",
+    "роста",
+    "случа",
+    "фоне",
+    "числа"
+   ],
+   "nums": [],
+   "source": "ProtoThema English",
+   "tags": [
+    "#быт",
+    "#Греция"
+   ]
   }
  ]
 }
