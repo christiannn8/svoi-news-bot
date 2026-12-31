@@ -842,6 +842,37 @@
     "#быт",
     "#Греция"
    ]
+  },
+  {
+   "day": "2026-12-31",
+   "at": "2026-12-31T07:53:58.591497+00:00",
+   "message_id": 110,
+   "url_n": "https://ertnews.gr/roi-idiseon/paramoni-protoxronias-ta-teleytaia-dromologia-gia-leoforeia-trolei-metro-ilektriko-kai-tram-oi-ores-pou-prepei-na-proseksete",
+   "link": "https://www.ertnews.gr/roi-idiseon/paramoni-protoxronias-ta-teleytaia-dromologia-gia-leoforeia-trolei-metro-ilektriko-kai-tram-oi-ores-pou-prepei-na-proseksete/",
+   "title_ru": "Канун Нового года: последние рейсы автобусов, троллейбусов, метро, электрички и трамваев — на какие часы следует обратить внимание",
+   "tok": [
+    "автоб",
+    "внима",
+    "года",
+    "какие",
+    "канун",
+    "метро",
+    "новог",
+    "обрат",
+    "после",
+    "рейсы",
+    "следу",
+    "трамв",
+    "тролл",
+    "часы",
+    "элект"
+   ],
+   "nums": [],
+   "source": "ERT News",
+   "tags": [
+    "#транспорт",
+    "#Греция"
+   ]
   }
  ]
 }
