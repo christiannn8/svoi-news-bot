@@ -1,0 +1,43 @@
+{
+ "dates": "1-3 января",
+ "bg_position": "center 8%",
+ "bg_source": "https://commons.wikimedia.org/wiki/File:Christmas_Tree_In_Syntagma_Square_Athens_(240184375).jpeg",
+ "events": [
+  {
+   "day": "пт-вс",
+   "time": "10:00-22:00",
+   "name": "Каток у Канала",
+   "place": "SNFCC, Палео Фалиро",
+   "tags": "бесплатно"
+  },
+  {
+   "day": "пт-вс",
+   "time": "с 17:00",
+   "name": "Световой фестиваль Dreamscape",
+   "place": "Парк SNFCC, Палео Фалиро",
+   "tags": ""
+  },
+  {
+   "day": "пт-вс",
+   "time": "11:00-22:00",
+   "name": "Makers’ Market",
+   "place": "Парк SNFCC, Палео Фалиро",
+   "tags": ""
+  },
+  {
+   "day": "пт-сб",
+   "time": "18:00",
+   "name": "Кино в парке",
+   "place": "Парк SNFCC, Палео Фалиро",
+   "tags": ""
+  },
+  {
+   "day": "до вс 3",
+   "time": "5 €",
+   "name": "Инсталляция clinamen",
+   "place": "Onassis Mandra, Плака",
+   "tags": ""
+  }
+ ],
+ "caption": "🎭 <b>Куда пойти на выходных · 1-3 января</b>\n\n⛸ <b>Каток у Канала</b> · пт-вс 10:00-22:00\nSNFCC, вход свободный, с 5 лет, до 7 января. В сб и вс с 17:00 играет пианино. Работает, если позволяет погода.\n<a href=\"https://www.google.com/maps/search/?api=1&query=Stavros+Niarchos+Foundation+Cultural+Center\">Карта</a> · <a href=\"https://www.snfcc.org/en/event/ice-rink-by-the-canal/\">Источник</a>\n\n✨ <b>Световой фестиваль Dreamscape</b> · пт-вс с 17:00\nПарк SNFCC. Светящиеся фигуры Седрика Ле Борня среди деревьев, последние дни, до 7 января.\n<a href=\"https://www.google.com/maps/search/?api=1&query=Stavros+Niarchos+Park\">Карта</a> · <a href=\"https://www.snfcc.org/en/event/light-installations-festival-dreamscape/\">Источник</a>\n\n🎁 <b>Makers’ Market</b> · пт-вс 11:00-22:00\nПарк SNFCC. 22 мастера с подарками ручной работы, горячие напитки и мастер-классы.\n<a href=\"https://www.google.com/maps/search/?api=1&query=Stavros+Niarchos+Park\">Карта</a> · <a href=\"https://www.snfcc.org/en/event/makers-market/\">Источник</a>\n\n🎬 <b>Кино в парке</b> · пт 1.01 и сб 2.01, 18:00\nКиоск парка SNFCC. «Бэтмен возвращается» и «Секреты Лос-Анджелеса» под открытым небом.\n<a href=\"https://www.google.com/maps/search/?api=1&query=Stavros+Niarchos+Park\">Карта</a> · <a href=\"https://www.snfcc.org/en/event/park-your-cinema-christmas-edition-2026/\">Источник</a>\n\n🥣 <b>Инсталляция clinamen</b> · до вс 3.01\nOnassis Mandra у Акрополя. Фарфоровые чаши звенят на воде. 11:00-14:30 и 17:30-21:30, билет 5 €.\n<a href=\"https://www.google.com/maps/search/?api=1&query=Onassis+Mandra+Dionysiou+Areopagitou+2+Athens\">Карта</a> · <a href=\"https://www.thisisathens.org/events/celeste-boursier-mougenot-clinamen\">Источник</a>\n\n💬 Знаете хорошее событие? Напишите в «Вопросы и помощь».\nФон: Georgios Liakopoulos, Wikimedia Commons, CC BY-SA 3.0"
+}
