@@ -873,6 +873,37 @@
     "#транспорт",
     "#Греция"
    ]
+  },
+  {
+   "day": "2027-01-01",
+   "at": "2027-01-01T07:53:33.181267+00:00",
+   "message_id": 113,
+   "url_n": "https://en.protothema.gr/2026/12/31/flu-hospital-admissions-top-1000-in-greece-as-people-with-symptoms-urged-to-avoid-festive-gatherings",
+   "link": "https://en.protothema.gr/2026/12/31/flu-hospital-admissions-top-1000-in-greece-as-people-with-symptoms-urged-to-avoid-festive-gatherings/",
+   "title_ru": "Число госпитализаций из-за гриппа в Греции превысило 1 000; людям с симптомами рекомендуется воздерживаться от участия в праздничных мероприятиях",
+   "tok": [
+    "000",
+    "возде",
+    "госпи",
+    "греци",
+    "грипп",
+    "людям",
+    "мероп",
+    "празд",
+    "превы",
+    "реком",
+    "симпт",
+    "участ",
+    "число"
+   ],
+   "nums": [
+    "1,000"
+   ],
+   "source": "ProtoThema English",
+   "tags": [
+    "#быт",
+    "#Греция"
+   ]
   }
  ]
 }
