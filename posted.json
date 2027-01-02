@@ -904,6 +904,36 @@
     "#быт",
     "#Греция"
    ]
+  },
+  {
+   "day": "2027-01-02",
+   "at": "2027-01-02T07:53:40.754052+00:00",
+   "message_id": 116,
+   "url_n": "https://en.protothema.gr/2027/01/02/flu-and-coronavirus-surge-ioannina-in-the-red-as-viral-load-rises-by-150",
+   "link": "https://en.protothema.gr/2027/01/02/flu-and-coronavirus-surge-ioannina-in-the-red-as-viral-load-rises-by-150/",
+   "title_ru": "Всплеск заболеваемости гриппом и коронавирусом: Иоаннина находится в «красной зоне» из-за роста вирусной нагрузки на 150 %",
+   "tok": [
+    "150",
+    "вирус",
+    "вспле",
+    "грипп",
+    "забол",
+    "зоне",
+    "иоанн",
+    "корон",
+    "красн",
+    "нагру",
+    "наход",
+    "роста"
+   ],
+   "nums": [
+    "150"
+   ],
+   "source": "ProtoThema English",
+   "tags": [
+    "#быт",
+    "#Греция"
+   ]
   }
  ]
 }
